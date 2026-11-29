@@ -11,37 +11,32 @@
     --caixa-dagua: #1F5FBF;
     --fita: #F3C623;
     --branco: #FFFFFF;
-
+    
     --fonte-cartaz: "Big Shoulders", "Arial Narrow", sans-serif;
     --fonte-texto: "Archivo", Arial, sans-serif;
-
 }
-
 body {
-    background: #E2DFD8;
-    color: #0F1E3D;
+    background-color: var(--concreto);
+    color: var(--tinta);
     font-family: var(--fonte-texto);
     font-size: 17px;
     line-height: 1.55;
 }
 
-a{
-    color: #0F1E3D;
+a {
+    color: inherit;
 }
-
 
 h1, h2, h3 {
     font-family: var(--fonte-cartaz);
     font-weight: 900;
     line-height: 0.95;
-
 }
 
 .conteudo {
     max-width: 1200px;
     margin-inline: auto;
     padding-inline: 32px;
-
 }
 
 .topo {
@@ -49,14 +44,10 @@ h1, h2, h3 {
     display: flex;
     justify-content: space-between;
     align-items: center;
-    font-family: var(--fonte-cartaz);
-    font-size: 34px;
-    font-weight: 900;
-
 }
 
 .logo {
-    font-family:  var(--fonte-cartaz);
+    font-family: var(--fonte-cartaz);
     font-size: 34px;
     font-weight: 900;
     text-decoration: none;
@@ -65,11 +56,9 @@ h1, h2, h3 {
 .menu {
     display: flex;
     gap: 36px;
-
 }
 
 .menu a {
-
     font-weight: 600;
     text-decoration: none;
     padding-bottom: 4px;
@@ -78,14 +67,11 @@ h1, h2, h3 {
 
 .menu a:hover {
     border-bottom-color: var(--tinta);
-
 }
 
 .menu a.atual {
     border-bottom-color: var(--fita);
-
 }
-
 
 .foto {
     background: var(--concreto-escuro);
@@ -219,7 +205,22 @@ h1, h2, h3 {
 }
 
 
+@media (max-width: 800px) {
+    .oficina,
+    .rodape-colunas {
+        flex-direction: column;
+        align-items: stretch;
+    }
 
+    .titulo-pagina {
+        font-size: 96px;
+    }
+
+    .oficina .foto,
+    .oficina-detalhes {
+        width: 100%;
+    }
+}
 
 
 
